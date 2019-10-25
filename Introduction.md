@@ -1,0 +1,1 @@
+It was a typical day for The Orange Cat at the elementary school. One time he saw the group of bullies named the Black Cat Group, a group of black cats that do bullying for fun and money, apparently abusing the student in the hallways of the school. Wondering about it, he saw an opportunity to end the group’s actions of bullying that had plagued the school for five years.
