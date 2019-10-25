@@ -1,0 +1,3 @@
+The Orange Cat - The protagonist and the titular character of the story. He is a kind-hearted and respected anthropomorphic cat with a sense of attitude. He often looks around for suspicious people that brings danger to his friends, and if it were to happen, he would try to end it and save his friends.
+
+Black Cat Group - They are a group of five vicious anthropomorphic black cats at the school that engages in bullying for fun and for money.
